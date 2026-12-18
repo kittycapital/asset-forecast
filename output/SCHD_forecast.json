@@ -3,14 +3,10 @@
   "name": "\ubbf8\uad6d \ubc30\ub2f9",
   "category": "dividend",
   "color": "#5c6bc0",
-  "generated_at": "2026-12-17T12:40:26Z",
-  "last_price": 33.17,
-  "last_date": "2026-12-16",
+  "generated_at": "2026-12-18T12:16:48Z",
+  "last_price": 33.69,
+  "last_date": "2026-12-17",
   "historical": [
-    {
-      "date": "2025-12-16",
-      "price": 27.47
-    },
     {
       "date": "2025-12-17",
       "price": 27.6
@@ -1010,1320 +1006,1324 @@
     {
       "date": "2026-12-16",
       "price": 33.17
+    },
+    {
+      "date": "2026-12-17",
+      "price": 33.69
     }
   ],
   "forecast": {
     "daily": [
       {
-        "date": "2026-12-17",
-        "predicted": 33.13,
-        "lower_70": 32.77,
-        "upper_70": 33.49,
-        "lower_90": 32.57,
-        "upper_90": 33.68
-      },
-      {
         "date": "2026-12-18",
-        "predicted": 33.1,
-        "lower_70": 32.59,
-        "upper_70": 33.61,
-        "lower_90": 32.29,
-        "upper_90": 33.91
+        "predicted": 33.67,
+        "lower_70": 33.29,
+        "upper_70": 34.04,
+        "lower_90": 33.08,
+        "upper_90": 34.25
       },
       {
         "date": "2026-12-19",
-        "predicted": 33.07,
-        "lower_70": 32.44,
-        "upper_70": 33.68,
-        "lower_90": 32.06,
-        "upper_90": 34.05
-      },
-      {
-        "date": "2026-12-20",
-        "predicted": 33.02,
-        "lower_70": 32.33,
-        "upper_70": 33.76,
-        "lower_90": 31.89,
-        "upper_90": 34.19
-      },
-      {
-        "date": "2026-12-21",
-        "predicted": 32.98,
-        "lower_70": 32.21,
-        "upper_70": 33.79,
-        "lower_90": 31.76,
-        "upper_90": 34.29
-      },
-      {
-        "date": "2026-12-22",
-        "predicted": 32.94,
-        "lower_70": 32.05,
-        "upper_70": 33.83,
-        "lower_90": 31.6,
-        "upper_90": 34.41
-      },
-      {
-        "date": "2026-12-23",
-        "predicted": 32.88,
-        "lower_70": 31.93,
-        "upper_70": 33.88,
-        "lower_90": 31.44,
+        "predicted": 33.64,
+        "lower_70": 33.13,
+        "upper_70": 34.16,
+        "lower_90": 32.84,
         "upper_90": 34.48
       },
       {
+        "date": "2026-12-20",
+        "predicted": 33.61,
+        "lower_70": 33.0,
+        "upper_70": 34.26,
+        "lower_90": 32.6,
+        "upper_90": 34.64
+      },
+      {
+        "date": "2026-12-21",
+        "predicted": 33.58,
+        "lower_70": 32.85,
+        "upper_70": 34.31,
+        "lower_90": 32.44,
+        "upper_90": 34.79
+      },
+      {
+        "date": "2026-12-22",
+        "predicted": 33.56,
+        "lower_70": 32.75,
+        "upper_70": 34.38,
+        "lower_90": 32.28,
+        "upper_90": 34.9
+      },
+      {
+        "date": "2026-12-23",
+        "predicted": 33.53,
+        "lower_70": 32.63,
+        "upper_70": 34.42,
+        "lower_90": 32.1,
+        "upper_90": 35.02
+      },
+      {
         "date": "2026-12-24",
-        "predicted": 32.83,
-        "lower_70": 31.83,
-        "upper_70": 33.9,
-        "lower_90": 31.31,
-        "upper_90": 34.56
+        "predicted": 33.51,
+        "lower_70": 32.53,
+        "upper_70": 34.5,
+        "lower_90": 31.95,
+        "upper_90": 35.1
       },
       {
         "date": "2026-12-25",
-        "predicted": 32.81,
-        "lower_70": 31.76,
-        "upper_70": 33.91,
-        "lower_90": 31.17,
-        "upper_90": 34.59
+        "predicted": 33.47,
+        "lower_70": 32.44,
+        "upper_70": 34.52,
+        "lower_90": 31.84,
+        "upper_90": 35.2
       },
       {
         "date": "2026-12-26",
-        "predicted": 32.78,
-        "lower_70": 31.64,
-        "upper_70": 33.93,
-        "lower_90": 31.04,
-        "upper_90": 34.61
+        "predicted": 33.44,
+        "lower_70": 32.36,
+        "upper_70": 34.56,
+        "lower_90": 31.68,
+        "upper_90": 35.28
       },
       {
         "date": "2026-12-27",
-        "predicted": 32.73,
-        "lower_70": 31.55,
-        "upper_70": 33.93,
-        "lower_90": 30.9,
-        "upper_90": 34.65
+        "predicted": 33.39,
+        "lower_70": 32.27,
+        "upper_70": 34.58,
+        "lower_90": 31.6,
+        "upper_90": 35.31
       },
       {
         "date": "2026-12-28",
-        "predicted": 32.69,
-        "lower_70": 31.46,
-        "upper_70": 33.97,
-        "lower_90": 30.8,
-        "upper_90": 34.72
+        "predicted": 33.37,
+        "lower_70": 32.22,
+        "upper_70": 34.63,
+        "lower_90": 31.49,
+        "upper_90": 35.36
       },
       {
         "date": "2026-12-29",
-        "predicted": 32.64,
-        "lower_70": 31.36,
-        "upper_70": 33.95,
-        "lower_90": 30.7,
-        "upper_90": 34.78
+        "predicted": 33.35,
+        "lower_70": 32.13,
+        "upper_70": 34.65,
+        "lower_90": 31.43,
+        "upper_90": 35.45
       },
       {
         "date": "2026-12-30",
-        "predicted": 32.61,
-        "lower_70": 31.29,
-        "upper_70": 33.98,
-        "lower_90": 30.58,
-        "upper_90": 34.82
+        "predicted": 33.33,
+        "lower_70": 32.07,
+        "upper_70": 34.67,
+        "lower_90": 31.3,
+        "upper_90": 35.51
       },
       {
         "date": "2026-12-31",
-        "predicted": 32.56,
-        "lower_70": 31.2,
-        "upper_70": 34.0,
-        "lower_90": 30.48,
-        "upper_90": 34.82
+        "predicted": 33.3,
+        "lower_70": 32.0,
+        "upper_70": 34.69,
+        "lower_90": 31.24,
+        "upper_90": 35.6
       },
       {
         "date": "2027-01-01",
-        "predicted": 32.53,
-        "lower_70": 31.11,
-        "upper_70": 33.97,
-        "lower_90": 30.33,
-        "upper_90": 34.9
+        "predicted": 33.28,
+        "lower_70": 31.92,
+        "upper_70": 34.74,
+        "lower_90": 31.14,
+        "upper_90": 35.63
       },
       {
         "date": "2027-01-02",
-        "predicted": 32.48,
-        "lower_70": 31.04,
-        "upper_70": 33.99,
-        "lower_90": 30.22,
-        "upper_90": 34.92
+        "predicted": 33.26,
+        "lower_70": 31.84,
+        "upper_70": 34.76,
+        "lower_90": 31.04,
+        "upper_90": 35.66
       },
       {
         "date": "2027-01-03",
-        "predicted": 32.43,
-        "lower_70": 30.96,
-        "upper_70": 33.98,
-        "lower_90": 30.15,
-        "upper_90": 34.95
+        "predicted": 33.23,
+        "lower_70": 31.78,
+        "upper_70": 34.79,
+        "lower_90": 30.95,
+        "upper_90": 35.72
       },
       {
         "date": "2027-01-04",
-        "predicted": 32.38,
-        "lower_70": 30.88,
-        "upper_70": 33.98,
-        "lower_90": 30.07,
-        "upper_90": 34.97
+        "predicted": 33.21,
+        "lower_70": 31.73,
+        "upper_70": 34.81,
+        "lower_90": 30.86,
+        "upper_90": 35.76
       },
       {
         "date": "2027-01-05",
-        "predicted": 32.35,
-        "lower_70": 30.79,
-        "upper_70": 33.97,
-        "lower_90": 29.94,
-        "upper_90": 34.95
+        "predicted": 33.18,
+        "lower_70": 31.66,
+        "upper_70": 34.81,
+        "lower_90": 30.75,
+        "upper_90": 35.84
       },
       {
         "date": "2027-01-06",
-        "predicted": 32.3,
-        "lower_70": 30.72,
-        "upper_70": 33.93,
-        "lower_90": 29.81,
-        "upper_90": 34.94
+        "predicted": 33.14,
+        "lower_70": 31.59,
+        "upper_70": 34.83,
+        "lower_90": 30.68,
+        "upper_90": 35.88
       },
       {
         "date": "2027-01-07",
-        "predicted": 32.27,
-        "lower_70": 30.66,
-        "upper_70": 33.9,
-        "lower_90": 29.76,
-        "upper_90": 34.89
+        "predicted": 33.13,
+        "lower_70": 31.51,
+        "upper_70": 34.83,
+        "lower_90": 30.64,
+        "upper_90": 35.93
       },
       {
         "date": "2027-01-08",
-        "predicted": 32.22,
-        "lower_70": 30.61,
-        "upper_70": 33.93,
-        "lower_90": 29.62,
-        "upper_90": 34.91
+        "predicted": 33.09,
+        "lower_70": 31.48,
+        "upper_70": 34.83,
+        "lower_90": 30.54,
+        "upper_90": 35.98
       },
       {
         "date": "2027-01-09",
-        "predicted": 32.17,
-        "lower_70": 30.55,
-        "upper_70": 33.91,
-        "lower_90": 29.56,
-        "upper_90": 34.9
+        "predicted": 33.09,
+        "lower_70": 31.39,
+        "upper_70": 34.84,
+        "lower_90": 30.41,
+        "upper_90": 36.0
       },
       {
         "date": "2027-01-10",
-        "predicted": 32.12,
-        "lower_70": 30.45,
-        "upper_70": 33.9,
-        "lower_90": 29.45,
-        "upper_90": 34.99
+        "predicted": 33.06,
+        "lower_70": 31.34,
+        "upper_70": 34.85,
+        "lower_90": 30.38,
+        "upper_90": 36.07
       },
       {
         "date": "2027-01-11",
-        "predicted": 32.07,
-        "lower_70": 30.39,
-        "upper_70": 33.87,
-        "lower_90": 29.36,
-        "upper_90": 34.96
+        "predicted": 33.03,
+        "lower_70": 31.28,
+        "upper_70": 34.87,
+        "lower_90": 30.25,
+        "upper_90": 36.12
       },
       {
         "date": "2027-01-12",
-        "predicted": 32.04,
-        "lower_70": 30.31,
-        "upper_70": 33.86,
-        "lower_90": 29.28,
-        "upper_90": 35.0
+        "predicted": 33.0,
+        "lower_70": 31.23,
+        "upper_70": 34.89,
+        "lower_90": 30.19,
+        "upper_90": 36.13
       },
       {
         "date": "2027-01-13",
-        "predicted": 31.99,
-        "lower_70": 30.24,
-        "upper_70": 33.87,
-        "lower_90": 29.21,
-        "upper_90": 35.01
+        "predicted": 32.95,
+        "lower_70": 31.19,
+        "upper_70": 34.94,
+        "lower_90": 30.13,
+        "upper_90": 36.16
       },
       {
         "date": "2027-01-14",
-        "predicted": 31.95,
-        "lower_70": 30.16,
-        "upper_70": 33.84,
-        "lower_90": 29.09,
-        "upper_90": 35.02
+        "predicted": 32.94,
+        "lower_70": 31.13,
+        "upper_70": 34.9,
+        "lower_90": 30.04,
+        "upper_90": 36.26
       },
       {
         "date": "2027-01-15",
-        "predicted": 31.91,
-        "lower_70": 30.1,
-        "upper_70": 33.81,
-        "lower_90": 29.07,
-        "upper_90": 34.96
+        "predicted": 32.93,
+        "lower_70": 31.07,
+        "upper_70": 34.89,
+        "lower_90": 29.96,
+        "upper_90": 36.22
       },
       {
         "date": "2027-01-16",
-        "predicted": 31.85,
-        "lower_70": 30.01,
-        "upper_70": 33.84,
-        "lower_90": 28.99,
-        "upper_90": 35.06
+        "predicted": 32.92,
+        "lower_70": 31.05,
+        "upper_70": 34.87,
+        "lower_90": 29.9,
+        "upper_90": 36.28
       },
       {
         "date": "2027-01-17",
-        "predicted": 31.84,
-        "lower_70": 29.95,
-        "upper_70": 33.84,
-        "lower_90": 28.89,
-        "upper_90": 35.05
+        "predicted": 32.92,
+        "lower_70": 30.97,
+        "upper_70": 34.92,
+        "lower_90": 29.78,
+        "upper_90": 36.25
       },
       {
         "date": "2027-01-18",
-        "predicted": 31.79,
-        "lower_70": 29.89,
-        "upper_70": 33.82,
-        "lower_90": 28.82,
-        "upper_90": 35.07
+        "predicted": 32.88,
+        "lower_70": 30.91,
+        "upper_70": 34.94,
+        "lower_90": 29.73,
+        "upper_90": 36.28
       },
       {
         "date": "2027-01-19",
-        "predicted": 31.76,
-        "lower_70": 29.82,
-        "upper_70": 33.78,
-        "lower_90": 28.74,
-        "upper_90": 35.1
+        "predicted": 32.85,
+        "lower_70": 30.83,
+        "upper_70": 34.93,
+        "lower_90": 29.68,
+        "upper_90": 36.3
       },
       {
         "date": "2027-01-20",
-        "predicted": 31.71,
-        "lower_70": 29.73,
-        "upper_70": 33.76,
-        "lower_90": 28.63,
-        "upper_90": 35.12
+        "predicted": 32.83,
+        "lower_70": 30.75,
+        "upper_70": 34.95,
+        "lower_90": 29.62,
+        "upper_90": 36.34
       },
       {
         "date": "2027-01-21",
-        "predicted": 31.68,
-        "lower_70": 29.67,
-        "upper_70": 33.77,
-        "lower_90": 28.58,
-        "upper_90": 35.11
+        "predicted": 32.81,
+        "lower_70": 30.7,
+        "upper_70": 34.94,
+        "lower_90": 29.55,
+        "upper_90": 36.36
       },
       {
         "date": "2027-01-22",
-        "predicted": 31.66,
-        "lower_70": 29.63,
-        "upper_70": 33.71,
-        "lower_90": 28.5,
-        "upper_90": 35.12
+        "predicted": 32.8,
+        "lower_70": 30.63,
+        "upper_70": 34.95,
+        "lower_90": 29.47,
+        "upper_90": 36.38
       },
       {
         "date": "2027-01-23",
-        "predicted": 31.6,
-        "lower_70": 29.57,
-        "upper_70": 33.75,
-        "lower_90": 28.36,
-        "upper_90": 35.14
+        "predicted": 32.78,
+        "lower_70": 30.61,
+        "upper_70": 34.96,
+        "lower_90": 29.38,
+        "upper_90": 36.43
       },
       {
         "date": "2027-01-24",
-        "predicted": 31.56,
-        "lower_70": 29.52,
-        "upper_70": 33.72,
-        "lower_90": 28.34,
-        "upper_90": 35.12
+        "predicted": 32.75,
+        "lower_70": 30.55,
+        "upper_70": 34.97,
+        "lower_90": 29.33,
+        "upper_90": 36.39
       },
       {
         "date": "2027-01-25",
-        "predicted": 31.53,
-        "lower_70": 29.48,
-        "upper_70": 33.77,
-        "lower_90": 28.29,
-        "upper_90": 35.16
+        "predicted": 32.69,
+        "lower_70": 30.55,
+        "upper_70": 34.99,
+        "lower_90": 29.28,
+        "upper_90": 36.44
       },
       {
         "date": "2027-01-26",
-        "predicted": 31.51,
-        "lower_70": 29.38,
-        "upper_70": 33.77,
-        "lower_90": 28.15,
-        "upper_90": 35.17
+        "predicted": 32.68,
+        "lower_70": 30.49,
+        "upper_70": 35.01,
+        "lower_90": 29.28,
+        "upper_90": 36.44
       },
       {
         "date": "2027-01-27",
-        "predicted": 31.46,
-        "lower_70": 29.33,
-        "upper_70": 33.73,
-        "lower_90": 28.06,
-        "upper_90": 35.14
+        "predicted": 32.65,
+        "lower_70": 30.43,
+        "upper_70": 34.99,
+        "lower_90": 29.19,
+        "upper_90": 36.44
       },
       {
         "date": "2027-01-28",
-        "predicted": 31.42,
-        "lower_70": 29.28,
-        "upper_70": 33.75,
-        "lower_90": 27.97,
-        "upper_90": 35.2
+        "predicted": 32.61,
+        "lower_70": 30.38,
+        "upper_70": 35.02,
+        "lower_90": 29.07,
+        "upper_90": 36.45
       },
       {
         "date": "2027-01-29",
-        "predicted": 31.39,
-        "lower_70": 29.18,
-        "upper_70": 33.72,
-        "lower_90": 27.96,
-        "upper_90": 35.25
+        "predicted": 32.58,
+        "lower_70": 30.33,
+        "upper_70": 34.99,
+        "lower_90": 29.0,
+        "upper_90": 36.49
       },
       {
         "date": "2027-01-30",
-        "predicted": 31.32,
-        "lower_70": 29.14,
-        "upper_70": 33.7,
-        "lower_90": 27.91,
-        "upper_90": 35.25
+        "predicted": 32.53,
+        "lower_70": 30.27,
+        "upper_70": 34.97,
+        "lower_90": 28.91,
+        "upper_90": 36.49
       },
       {
         "date": "2027-01-31",
-        "predicted": 31.28,
-        "lower_70": 29.08,
-        "upper_70": 33.72,
-        "lower_90": 27.78,
-        "upper_90": 35.2
+        "predicted": 32.52,
+        "lower_70": 30.26,
+        "upper_70": 34.97,
+        "lower_90": 28.87,
+        "upper_90": 36.47
       },
       {
         "date": "2027-02-01",
-        "predicted": 31.24,
-        "lower_70": 28.98,
-        "upper_70": 33.68,
-        "lower_90": 27.74,
-        "upper_90": 35.18
+        "predicted": 32.51,
+        "lower_70": 30.18,
+        "upper_70": 34.98,
+        "lower_90": 28.82,
+        "upper_90": 36.5
       },
       {
         "date": "2027-02-02",
-        "predicted": 31.21,
-        "lower_70": 28.95,
-        "upper_70": 33.67,
-        "lower_90": 27.66,
-        "upper_90": 35.2
+        "predicted": 32.49,
+        "lower_70": 30.14,
+        "upper_70": 34.98,
+        "lower_90": 28.75,
+        "upper_90": 36.6
       },
       {
         "date": "2027-02-03",
-        "predicted": 31.18,
-        "lower_70": 28.87,
-        "upper_70": 33.65,
-        "lower_90": 27.66,
-        "upper_90": 35.18
+        "predicted": 32.44,
+        "lower_70": 30.09,
+        "upper_70": 34.99,
+        "lower_90": 28.72,
+        "upper_90": 36.58
       },
       {
         "date": "2027-02-04",
-        "predicted": 31.14,
-        "lower_70": 28.8,
-        "upper_70": 33.61,
-        "lower_90": 27.6,
-        "upper_90": 35.13
+        "predicted": 32.43,
+        "lower_70": 30.03,
+        "upper_70": 34.97,
+        "lower_90": 28.64,
+        "upper_90": 36.58
       },
       {
         "date": "2027-02-05",
-        "predicted": 31.1,
-        "lower_70": 28.78,
-        "upper_70": 33.58,
-        "lower_90": 27.49,
-        "upper_90": 35.18
+        "predicted": 32.41,
+        "lower_70": 29.99,
+        "upper_70": 34.98,
+        "lower_90": 28.56,
+        "upper_90": 36.58
       },
       {
         "date": "2027-02-06",
-        "predicted": 31.07,
-        "lower_70": 28.73,
-        "upper_70": 33.57,
-        "lower_90": 27.48,
-        "upper_90": 35.18
+        "predicted": 32.35,
+        "lower_70": 29.97,
+        "upper_70": 34.95,
+        "lower_90": 28.46,
+        "upper_90": 36.63
       },
       {
         "date": "2027-02-07",
-        "predicted": 31.0,
-        "lower_70": 28.7,
-        "upper_70": 33.54,
-        "lower_90": 27.37,
-        "upper_90": 35.13
+        "predicted": 32.33,
+        "lower_70": 29.91,
+        "upper_70": 34.97,
+        "lower_90": 28.46,
+        "upper_90": 36.65
       },
       {
         "date": "2027-02-08",
-        "predicted": 30.94,
-        "lower_70": 28.61,
-        "upper_70": 33.49,
-        "lower_90": 27.31,
-        "upper_90": 35.17
+        "predicted": 32.28,
+        "lower_70": 29.86,
+        "upper_70": 34.97,
+        "lower_90": 28.4,
+        "upper_90": 36.7
       },
       {
         "date": "2027-02-09",
-        "predicted": 30.92,
-        "lower_70": 28.55,
-        "upper_70": 33.49,
-        "lower_90": 27.25,
-        "upper_90": 35.12
+        "predicted": 32.27,
+        "lower_70": 29.83,
+        "upper_70": 34.94,
+        "lower_90": 28.33,
+        "upper_90": 36.68
       },
       {
         "date": "2027-02-10",
-        "predicted": 30.89,
-        "lower_70": 28.49,
-        "upper_70": 33.46,
-        "lower_90": 27.17,
-        "upper_90": 35.07
+        "predicted": 32.23,
+        "lower_70": 29.77,
+        "upper_70": 34.98,
+        "lower_90": 28.31,
+        "upper_90": 36.67
       },
       {
         "date": "2027-02-11",
-        "predicted": 30.85,
-        "lower_70": 28.41,
-        "upper_70": 33.46,
-        "lower_90": 27.11,
-        "upper_90": 35.08
+        "predicted": 32.23,
+        "lower_70": 29.73,
+        "upper_70": 35.04,
+        "lower_90": 28.24,
+        "upper_90": 36.65
       },
       {
         "date": "2027-02-12",
-        "predicted": 30.81,
-        "lower_70": 28.38,
-        "upper_70": 33.44,
-        "lower_90": 27.07,
-        "upper_90": 35.1
+        "predicted": 32.23,
+        "lower_70": 29.66,
+        "upper_70": 35.03,
+        "lower_90": 28.21,
+        "upper_90": 36.68
       },
       {
         "date": "2027-02-13",
-        "predicted": 30.79,
-        "lower_70": 28.3,
-        "upper_70": 33.45,
-        "lower_90": 26.98,
-        "upper_90": 35.06
+        "predicted": 32.23,
+        "lower_70": 29.63,
+        "upper_70": 35.0,
+        "lower_90": 28.09,
+        "upper_90": 36.73
       },
       {
         "date": "2027-02-14",
-        "predicted": 30.74,
-        "lower_70": 28.24,
-        "upper_70": 33.46,
-        "lower_90": 26.98,
-        "upper_90": 35.04
+        "predicted": 32.21,
+        "lower_70": 29.56,
+        "upper_70": 35.0,
+        "lower_90": 28.09,
+        "upper_90": 36.74
       },
       {
         "date": "2027-02-15",
-        "predicted": 30.7,
-        "lower_70": 28.17,
-        "upper_70": 33.43,
-        "lower_90": 26.83,
-        "upper_90": 34.99
+        "predicted": 32.17,
+        "lower_70": 29.49,
+        "upper_70": 35.02,
+        "lower_90": 28.09,
+        "upper_90": 36.68
       },
       {
         "date": "2027-02-16",
-        "predicted": 30.64,
-        "lower_70": 28.13,
-        "upper_70": 33.43,
-        "lower_90": 26.77,
-        "upper_90": 35.02
+        "predicted": 32.17,
+        "lower_70": 29.48,
+        "upper_70": 34.99,
+        "lower_90": 27.98,
+        "upper_90": 36.74
       },
       {
         "date": "2027-02-17",
-        "predicted": 30.58,
-        "lower_70": 28.04,
-        "upper_70": 33.39,
-        "lower_90": 26.72,
-        "upper_90": 34.98
+        "predicted": 32.14,
+        "lower_70": 29.44,
+        "upper_70": 34.99,
+        "lower_90": 27.96,
+        "upper_90": 36.71
       },
       {
         "date": "2027-02-18",
-        "predicted": 30.56,
-        "lower_70": 27.99,
-        "upper_70": 33.33,
-        "lower_90": 26.62,
-        "upper_90": 34.95
+        "predicted": 32.1,
+        "lower_70": 29.41,
+        "upper_70": 34.97,
+        "lower_90": 27.93,
+        "upper_90": 36.76
       },
       {
         "date": "2027-02-19",
-        "predicted": 30.52,
-        "lower_70": 27.96,
-        "upper_70": 33.32,
-        "lower_90": 26.56,
-        "upper_90": 34.98
+        "predicted": 32.07,
+        "lower_70": 29.35,
+        "upper_70": 34.97,
+        "lower_90": 27.85,
+        "upper_90": 36.81
       },
       {
         "date": "2027-02-20",
-        "predicted": 30.47,
-        "lower_70": 27.85,
-        "upper_70": 33.35,
-        "lower_90": 26.48,
-        "upper_90": 34.98
+        "predicted": 32.02,
+        "lower_70": 29.32,
+        "upper_70": 35.0,
+        "lower_90": 27.8,
+        "upper_90": 36.79
       },
       {
         "date": "2027-02-21",
-        "predicted": 30.43,
-        "lower_70": 27.79,
-        "upper_70": 33.3,
-        "lower_90": 26.42,
-        "upper_90": 34.96
+        "predicted": 32.0,
+        "lower_70": 29.3,
+        "upper_70": 34.99,
+        "lower_90": 27.72,
+        "upper_90": 36.89
       },
       {
         "date": "2027-02-22",
-        "predicted": 30.38,
-        "lower_70": 27.75,
-        "upper_70": 33.28,
-        "lower_90": 26.38,
-        "upper_90": 34.92
+        "predicted": 32.0,
+        "lower_70": 29.25,
+        "upper_70": 34.95,
+        "lower_90": 27.71,
+        "upper_90": 36.84
       },
       {
         "date": "2027-02-23",
-        "predicted": 30.33,
-        "lower_70": 27.68,
-        "upper_70": 33.2,
-        "lower_90": 26.37,
-        "upper_90": 34.86
+        "predicted": 31.95,
+        "lower_70": 29.21,
+        "upper_70": 34.96,
+        "lower_90": 27.66,
+        "upper_90": 36.78
       },
       {
         "date": "2027-02-24",
-        "predicted": 30.32,
-        "lower_70": 27.61,
-        "upper_70": 33.23,
-        "lower_90": 26.26,
-        "upper_90": 34.87
+        "predicted": 31.93,
+        "lower_70": 29.16,
+        "upper_70": 34.93,
+        "lower_90": 27.59,
+        "upper_90": 36.85
       },
       {
         "date": "2027-02-25",
-        "predicted": 30.26,
-        "lower_70": 27.57,
-        "upper_70": 33.24,
-        "lower_90": 26.24,
-        "upper_90": 34.88
+        "predicted": 31.9,
+        "lower_70": 29.12,
+        "upper_70": 34.95,
+        "lower_90": 27.55,
+        "upper_90": 36.82
       },
       {
         "date": "2027-02-26",
-        "predicted": 30.23,
-        "lower_70": 27.51,
-        "upper_70": 33.18,
-        "lower_90": 26.19,
-        "upper_90": 34.93
+        "predicted": 31.88,
+        "lower_70": 29.13,
+        "upper_70": 34.92,
+        "lower_90": 27.55,
+        "upper_90": 36.86
       },
       {
         "date": "2027-02-27",
-        "predicted": 30.22,
-        "lower_70": 27.46,
-        "upper_70": 33.19,
-        "lower_90": 26.09,
-        "upper_90": 34.87
+        "predicted": 31.85,
+        "lower_70": 29.03,
+        "upper_70": 34.91,
+        "lower_90": 27.45,
+        "upper_90": 36.84
       },
       {
         "date": "2027-02-28",
-        "predicted": 30.19,
-        "lower_70": 27.44,
-        "upper_70": 33.19,
-        "lower_90": 26.06,
-        "upper_90": 34.87
+        "predicted": 31.81,
+        "lower_70": 29.0,
+        "upper_70": 34.95,
+        "lower_90": 27.41,
+        "upper_90": 36.83
       },
       {
         "date": "2027-03-01",
-        "predicted": 30.15,
-        "lower_70": 27.4,
-        "upper_70": 33.13,
-        "lower_90": 25.92,
-        "upper_90": 34.9
+        "predicted": 31.81,
+        "lower_70": 28.92,
+        "upper_70": 34.91,
+        "lower_90": 27.39,
+        "upper_90": 36.84
       },
       {
         "date": "2027-03-02",
-        "predicted": 30.12,
-        "lower_70": 27.33,
-        "upper_70": 33.08,
-        "lower_90": 25.88,
-        "upper_90": 34.86
+        "predicted": 31.78,
+        "lower_70": 28.96,
+        "upper_70": 34.96,
+        "lower_90": 27.33,
+        "upper_90": 36.91
       },
       {
         "date": "2027-03-03",
-        "predicted": 30.08,
-        "lower_70": 27.28,
-        "upper_70": 33.02,
-        "lower_90": 25.81,
-        "upper_90": 34.82
+        "predicted": 31.76,
+        "lower_70": 28.89,
+        "upper_70": 34.95,
+        "lower_90": 27.28,
+        "upper_90": 36.92
       },
       {
         "date": "2027-03-04",
-        "predicted": 30.01,
-        "lower_70": 27.23,
-        "upper_70": 33.0,
-        "lower_90": 25.75,
-        "upper_90": 34.83
+        "predicted": 31.73,
+        "lower_70": 28.87,
+        "upper_70": 34.91,
+        "lower_90": 27.28,
+        "upper_90": 36.91
       },
       {
         "date": "2027-03-05",
-        "predicted": 29.97,
-        "lower_70": 27.17,
-        "upper_70": 33.04,
-        "lower_90": 25.68,
-        "upper_90": 34.85
+        "predicted": 31.69,
+        "lower_70": 28.8,
+        "upper_70": 34.87,
+        "lower_90": 27.2,
+        "upper_90": 36.89
       },
       {
         "date": "2027-03-06",
-        "predicted": 29.9,
-        "lower_70": 27.12,
-        "upper_70": 33.0,
-        "lower_90": 25.64,
-        "upper_90": 34.88
+        "predicted": 31.65,
+        "lower_70": 28.79,
+        "upper_70": 34.9,
+        "lower_90": 27.16,
+        "upper_90": 36.97
       },
       {
         "date": "2027-03-07",
-        "predicted": 29.89,
-        "lower_70": 27.06,
-        "upper_70": 32.98,
-        "lower_90": 25.59,
-        "upper_90": 34.88
+        "predicted": 31.67,
+        "lower_70": 28.69,
+        "upper_70": 34.89,
+        "lower_90": 27.14,
+        "upper_90": 36.96
       },
       {
         "date": "2027-03-08",
-        "predicted": 29.81,
-        "lower_70": 27.05,
-        "upper_70": 32.95,
-        "lower_90": 25.54,
-        "upper_90": 34.84
+        "predicted": 31.66,
+        "lower_70": 28.67,
+        "upper_70": 34.9,
+        "lower_90": 27.09,
+        "upper_90": 37.04
       },
       {
         "date": "2027-03-09",
-        "predicted": 29.77,
-        "lower_70": 27.0,
-        "upper_70": 32.93,
-        "lower_90": 25.47,
-        "upper_90": 34.81
+        "predicted": 31.61,
+        "lower_70": 28.63,
+        "upper_70": 34.83,
+        "lower_90": 27.04,
+        "upper_90": 37.07
       },
       {
         "date": "2027-03-10",
-        "predicted": 29.73,
-        "lower_70": 26.91,
-        "upper_70": 32.92,
-        "lower_90": 25.42,
-        "upper_90": 34.76
+        "predicted": 31.6,
+        "lower_70": 28.61,
+        "upper_70": 34.85,
+        "lower_90": 26.94,
+        "upper_90": 37.03
       },
       {
         "date": "2027-03-11",
-        "predicted": 29.69,
-        "lower_70": 26.86,
-        "upper_70": 32.91,
-        "lower_90": 25.36,
-        "upper_90": 34.72
+        "predicted": 31.59,
+        "lower_70": 28.55,
+        "upper_70": 34.85,
+        "lower_90": 26.92,
+        "upper_90": 37.04
       },
       {
         "date": "2027-03-12",
-        "predicted": 29.65,
-        "lower_70": 26.83,
-        "upper_70": 32.87,
-        "lower_90": 25.25,
-        "upper_90": 34.73
+        "predicted": 31.55,
+        "lower_70": 28.51,
+        "upper_70": 34.9,
+        "lower_90": 26.9,
+        "upper_90": 37.02
       },
       {
         "date": "2027-03-13",
-        "predicted": 29.62,
-        "lower_70": 26.78,
-        "upper_70": 32.8,
-        "lower_90": 25.25,
-        "upper_90": 34.73
+        "predicted": 31.51,
+        "lower_70": 28.5,
+        "upper_70": 34.86,
+        "lower_90": 26.84,
+        "upper_90": 37.02
       },
       {
         "date": "2027-03-14",
-        "predicted": 29.57,
-        "lower_70": 26.72,
-        "upper_70": 32.72,
-        "lower_90": 25.21,
-        "upper_90": 34.69
+        "predicted": 31.51,
+        "lower_70": 28.44,
+        "upper_70": 34.87,
+        "lower_90": 26.76,
+        "upper_90": 37.0
       },
       {
         "date": "2027-03-15",
-        "predicted": 29.53,
-        "lower_70": 26.65,
-        "upper_70": 32.73,
-        "lower_90": 25.12,
-        "upper_90": 34.74
+        "predicted": 31.46,
+        "lower_70": 28.4,
+        "upper_70": 34.84,
+        "lower_90": 26.75,
+        "upper_90": 37.09
       },
       {
         "date": "2027-03-16",
-        "predicted": 29.48,
-        "lower_70": 26.62,
-        "upper_70": 32.65,
-        "lower_90": 25.06,
-        "upper_90": 34.74
+        "predicted": 31.42,
+        "lower_70": 28.36,
+        "upper_70": 34.86,
+        "lower_90": 26.73,
+        "upper_90": 37.03
+      },
+      {
+        "date": "2027-03-17",
+        "predicted": 31.43,
+        "lower_70": 28.32,
+        "upper_70": 34.87,
+        "lower_90": 26.73,
+        "upper_90": 37.1
       }
     ],
     "weekly": [
       {
         "date": "2026-12-25",
-        "predicted": 33.21,
-        "lower_70": 32.47,
-        "upper_70": 33.97,
-        "lower_90": 32.06,
-        "upper_90": 34.47
+        "predicted": 33.77,
+        "lower_70": 33.01,
+        "upper_70": 34.52,
+        "lower_90": 32.59,
+        "upper_90": 34.99
       },
       {
         "date": "2027-01-01",
-        "predicted": 33.25,
-        "lower_70": 32.23,
-        "upper_70": 34.32,
-        "lower_90": 31.6,
-        "upper_90": 35.0
+        "predicted": 33.8,
+        "lower_70": 32.72,
+        "upper_70": 34.9,
+        "lower_90": 32.13,
+        "upper_90": 35.55
       },
       {
         "date": "2027-01-08",
-        "predicted": 33.29,
-        "lower_70": 32.0,
-        "upper_70": 34.63,
-        "lower_90": 31.29,
-        "upper_90": 35.44
+        "predicted": 33.85,
+        "lower_70": 32.57,
+        "upper_70": 35.21,
+        "lower_90": 31.82,
+        "upper_90": 35.99
       },
       {
         "date": "2027-01-15",
-        "predicted": 33.31,
-        "lower_70": 31.78,
-        "upper_70": 34.87,
-        "lower_90": 30.93,
-        "upper_90": 35.86
+        "predicted": 33.9,
+        "lower_70": 32.42,
+        "upper_70": 35.46,
+        "lower_90": 31.61,
+        "upper_90": 36.33
       },
       {
         "date": "2027-01-22",
-        "predicted": 33.32,
-        "lower_70": 31.67,
-        "upper_70": 35.08,
-        "lower_90": 30.67,
-        "upper_90": 36.16
+        "predicted": 33.91,
+        "lower_70": 32.31,
+        "upper_70": 35.71,
+        "lower_90": 31.34,
+        "upper_90": 36.84
       },
       {
         "date": "2027-01-29",
-        "predicted": 33.33,
-        "lower_70": 31.54,
-        "upper_70": 35.27,
-        "lower_90": 30.44,
-        "upper_90": 36.48
+        "predicted": 33.96,
+        "lower_70": 32.22,
+        "upper_70": 35.91,
+        "lower_90": 31.16,
+        "upper_90": 37.07
       },
       {
         "date": "2027-02-05",
-        "predicted": 33.35,
-        "lower_70": 31.42,
-        "upper_70": 35.46,
-        "lower_90": 30.3,
-        "upper_90": 36.72
+        "predicted": 33.99,
+        "lower_70": 32.11,
+        "upper_70": 36.1,
+        "lower_90": 31.02,
+        "upper_90": 37.34
       },
       {
         "date": "2027-02-12",
-        "predicted": 33.43,
-        "lower_70": 31.34,
-        "upper_70": 35.67,
-        "lower_90": 30.14,
-        "upper_90": 37.01
+        "predicted": 34.01,
+        "lower_70": 32.01,
+        "upper_70": 36.28,
+        "lower_90": 30.85,
+        "upper_90": 37.63
       },
       {
         "date": "2027-02-19",
-        "predicted": 33.43,
-        "lower_70": 31.23,
-        "upper_70": 35.8,
-        "lower_90": 29.96,
-        "upper_90": 37.28
+        "predicted": 34.07,
+        "lower_70": 31.89,
+        "upper_70": 36.43,
+        "lower_90": 30.69,
+        "upper_90": 37.89
       },
       {
         "date": "2027-02-26",
-        "predicted": 33.46,
-        "lower_70": 31.15,
-        "upper_70": 35.95,
-        "lower_90": 29.9,
-        "upper_90": 37.44
+        "predicted": 34.12,
+        "lower_70": 31.84,
+        "upper_70": 36.58,
+        "lower_90": 30.57,
+        "upper_90": 38.21
       },
       {
         "date": "2027-03-05",
-        "predicted": 33.44,
-        "lower_70": 31.07,
-        "upper_70": 36.08,
-        "lower_90": 29.68,
-        "upper_90": 37.68
+        "predicted": 34.15,
+        "lower_70": 31.72,
+        "upper_70": 36.77,
+        "lower_90": 30.41,
+        "upper_90": 38.43
       },
       {
         "date": "2027-03-12",
-        "predicted": 33.48,
-        "lower_70": 31.01,
-        "upper_70": 36.24,
-        "lower_90": 29.58,
-        "upper_90": 37.92
+        "predicted": 34.15,
+        "lower_70": 31.74,
+        "upper_70": 36.97,
+        "lower_90": 30.31,
+        "upper_90": 38.69
       },
       {
         "date": "2027-03-19",
-        "predicted": 33.5,
-        "lower_70": 30.92,
-        "upper_70": 36.34,
-        "lower_90": 29.5,
-        "upper_90": 38.08
+        "predicted": 34.2,
+        "lower_70": 31.62,
+        "upper_70": 37.12,
+        "lower_90": 30.21,
+        "upper_90": 39.01
       },
       {
         "date": "2027-03-26",
-        "predicted": 33.51,
-        "lower_70": 30.81,
-        "upper_70": 36.53,
-        "lower_90": 29.4,
-        "upper_90": 38.45
-      },
-      {
-        "date": "2027-04-02",
-        "predicted": 33.54,
-        "lower_70": 30.79,
-        "upper_70": 36.66,
-        "lower_90": 29.23,
-        "upper_90": 38.62
-      },
-      {
-        "date": "2027-04-09",
-        "predicted": 33.62,
-        "lower_70": 30.72,
-        "upper_70": 36.75,
-        "lower_90": 29.04,
-        "upper_90": 38.94
-      },
-      {
-        "date": "2027-04-16",
-        "predicted": 33.66,
-        "lower_70": 30.64,
-        "upper_70": 36.89,
-        "lower_90": 28.97,
+        "predicted": 34.22,
+        "lower_70": 31.53,
+        "upper_70": 37.25,
+        "lower_90": 30.08,
         "upper_90": 39.04
       },
       {
+        "date": "2027-04-02",
+        "predicted": 34.32,
+        "lower_70": 31.49,
+        "upper_70": 37.4,
+        "lower_90": 30.0,
+        "upper_90": 39.26
+      },
+      {
+        "date": "2027-04-09",
+        "predicted": 34.41,
+        "lower_70": 31.35,
+        "upper_70": 37.61,
+        "lower_90": 29.9,
+        "upper_90": 39.59
+      },
+      {
+        "date": "2027-04-16",
+        "predicted": 34.4,
+        "lower_70": 31.33,
+        "upper_70": 37.7,
+        "lower_90": 29.72,
+        "upper_90": 39.83
+      },
+      {
         "date": "2027-04-23",
-        "predicted": 33.72,
-        "lower_70": 30.55,
-        "upper_70": 37.1,
-        "lower_90": 28.91,
-        "upper_90": 39.32
+        "predicted": 34.46,
+        "lower_70": 31.31,
+        "upper_70": 37.85,
+        "lower_90": 29.61,
+        "upper_90": 40.05
       },
       {
         "date": "2027-04-30",
-        "predicted": 33.74,
-        "lower_70": 30.53,
-        "upper_70": 37.19,
-        "lower_90": 28.76,
-        "upper_90": 39.49
+        "predicted": 34.51,
+        "lower_70": 31.23,
+        "upper_70": 37.99,
+        "lower_90": 29.47,
+        "upper_90": 40.33
       },
       {
         "date": "2027-05-07",
-        "predicted": 33.78,
-        "lower_70": 30.45,
-        "upper_70": 37.32,
-        "lower_90": 28.71,
-        "upper_90": 39.63
+        "predicted": 34.56,
+        "lower_70": 31.19,
+        "upper_70": 38.13,
+        "lower_90": 29.36,
+        "upper_90": 40.44
       },
       {
         "date": "2027-05-14",
-        "predicted": 33.83,
-        "lower_70": 30.43,
-        "upper_70": 37.39,
-        "lower_90": 28.62,
-        "upper_90": 39.8
+        "predicted": 34.66,
+        "lower_70": 31.19,
+        "upper_70": 38.29,
+        "lower_90": 29.37,
+        "upper_90": 40.73
       },
       {
         "date": "2027-05-21",
-        "predicted": 33.78,
-        "lower_70": 30.43,
-        "upper_70": 37.48,
-        "lower_90": 28.49,
-        "upper_90": 39.89
+        "predicted": 34.67,
+        "lower_70": 31.12,
+        "upper_70": 38.47,
+        "lower_90": 29.16,
+        "upper_90": 40.91
       },
       {
         "date": "2027-05-28",
-        "predicted": 33.79,
-        "lower_70": 30.39,
-        "upper_70": 37.65,
-        "lower_90": 28.45,
-        "upper_90": 40.19
+        "predicted": 34.65,
+        "lower_70": 31.03,
+        "upper_70": 38.53,
+        "lower_90": 29.04,
+        "upper_90": 41.13
       },
       {
         "date": "2027-06-04",
-        "predicted": 33.77,
-        "lower_70": 30.31,
-        "upper_70": 37.76,
-        "lower_90": 28.43,
-        "upper_90": 40.34
+        "predicted": 34.67,
+        "lower_70": 30.96,
+        "upper_70": 38.76,
+        "lower_90": 29.02,
+        "upper_90": 41.56
       },
       {
         "date": "2027-06-11",
-        "predicted": 33.8,
-        "lower_70": 30.25,
-        "upper_70": 37.9,
-        "lower_90": 28.44,
-        "upper_90": 40.61
+        "predicted": 34.73,
+        "lower_70": 30.98,
+        "upper_70": 38.88,
+        "lower_90": 28.93,
+        "upper_90": 41.67
       },
       {
         "date": "2027-06-18",
-        "predicted": 33.89,
-        "lower_70": 30.23,
-        "upper_70": 38.02,
-        "lower_90": 28.3,
-        "upper_90": 40.89
+        "predicted": 34.75,
+        "lower_70": 30.85,
+        "upper_70": 39.0,
+        "lower_90": 28.86,
+        "upper_90": 41.76
       }
     ],
     "monthly": [
       {
         "date": "2027-01-31",
-        "predicted": 33.53,
-        "lower_70": 31.99,
-        "upper_70": 35.12,
-        "lower_90": 31.16,
-        "upper_90": 36.08
+        "predicted": 34.05,
+        "lower_70": 32.46,
+        "upper_70": 35.64,
+        "lower_90": 31.62,
+        "upper_90": 36.62
       },
       {
         "date": "2027-02-28",
-        "predicted": 33.8,
-        "lower_70": 31.7,
-        "upper_70": 36.16,
-        "lower_90": 30.51,
-        "upper_90": 37.58
+        "predicted": 34.39,
+        "lower_70": 32.23,
+        "upper_70": 36.71,
+        "lower_90": 31.04,
+        "upper_90": 38.22
       },
       {
         "date": "2027-03-31",
-        "predicted": 34.14,
-        "lower_70": 31.48,
-        "upper_70": 37.07,
-        "lower_90": 30.02,
-        "upper_90": 39.0
+        "predicted": 34.78,
+        "lower_70": 32.1,
+        "upper_70": 37.7,
+        "lower_90": 30.61,
+        "upper_90": 39.45
       },
       {
         "date": "2027-04-30",
-        "predicted": 34.52,
-        "lower_70": 31.43,
-        "upper_70": 37.94,
-        "lower_90": 29.71,
-        "upper_90": 40.1
+        "predicted": 35.15,
+        "lower_70": 32.04,
+        "upper_70": 38.6,
+        "lower_90": 30.38,
+        "upper_90": 40.69
       },
       {
         "date": "2027-05-31",
-        "predicted": 34.87,
-        "lower_70": 31.37,
-        "upper_70": 38.79,
-        "lower_90": 29.65,
-        "upper_90": 41.2
+        "predicted": 35.54,
+        "lower_70": 31.99,
+        "upper_70": 39.36,
+        "lower_90": 30.23,
+        "upper_90": 41.66
       },
       {
         "date": "2027-06-30",
-        "predicted": 35.2,
-        "lower_70": 31.35,
-        "upper_70": 39.55,
-        "lower_90": 29.36,
-        "upper_90": 42.35
+        "predicted": 35.88,
+        "lower_70": 32.06,
+        "upper_70": 40.18,
+        "lower_90": 30.13,
+        "upper_90": 42.67
       },
       {
         "date": "2027-07-31",
-        "predicted": 35.54,
-        "lower_70": 31.42,
-        "upper_70": 40.22,
-        "lower_90": 29.23,
-        "upper_90": 43.24
+        "predicted": 36.26,
+        "lower_70": 32.21,
+        "upper_70": 41.06,
+        "lower_90": 30.05,
+        "upper_90": 43.92
       },
       {
         "date": "2027-08-31",
-        "predicted": 35.85,
-        "lower_70": 31.46,
-        "upper_70": 40.85,
-        "lower_90": 29.09,
-        "upper_90": 44.24
+        "predicted": 36.72,
+        "lower_70": 32.31,
+        "upper_70": 41.82,
+        "lower_90": 29.9,
+        "upper_90": 45.02
       },
       {
         "date": "2027-09-30",
-        "predicted": 36.29,
-        "lower_70": 31.36,
-        "upper_70": 41.53,
-        "lower_90": 28.89,
-        "upper_90": 45.19
+        "predicted": 37.15,
+        "lower_70": 32.33,
+        "upper_70": 42.47,
+        "lower_90": 29.9,
+        "upper_90": 46.06
       },
       {
         "date": "2027-10-31",
-        "predicted": 36.67,
-        "lower_70": 31.49,
-        "upper_70": 42.46,
-        "lower_90": 28.92,
-        "upper_90": 46.09
+        "predicted": 37.45,
+        "lower_70": 32.4,
+        "upper_70": 43.09,
+        "lower_90": 29.83,
+        "upper_90": 46.98
       },
       {
         "date": "2027-11-30",
-        "predicted": 37.04,
-        "lower_70": 31.55,
-        "upper_70": 43.21,
-        "lower_90": 28.81,
-        "upper_90": 47.17
+        "predicted": 37.71,
+        "lower_70": 32.44,
+        "upper_70": 43.96,
+        "lower_90": 29.84,
+        "upper_90": 48.04
       },
       {
         "date": "2027-12-31",
-        "predicted": 37.49,
-        "lower_70": 31.67,
-        "upper_70": 43.86,
-        "lower_90": 28.82,
-        "upper_90": 47.85
+        "predicted": 38.2,
+        "lower_70": 32.64,
+        "upper_70": 44.84,
+        "lower_90": 29.79,
+        "upper_90": 48.97
       }
     ]
   },
   "simulation_7d": {
     "dates": [
-      "2026-12-16",
       "2026-12-17",
       "2026-12-18",
       "2026-12-19",
       "2026-12-20",
       "2026-12-21",
       "2026-12-22",
-      "2026-12-23"
+      "2026-12-23",
+      "2026-12-24"
     ],
-    "start_price": 33.17,
+    "start_price": 33.69,
     "predicted": [
-      33.17,
-      33.13,
-      33.09,
-      33.05,
-      33.02,
-      32.97,
-      32.94,
-      32.89
+      33.69,
+      33.66,
+      33.62,
+      33.59,
+      33.57,
+      33.55,
+      33.54,
+      33.51
     ],
     "lower_70": [
-      33.17,
-      32.78,
-      32.58,
-      32.43,
-      32.31,
-      32.2,
-      32.08,
-      31.97
+      33.69,
+      33.29,
+      33.12,
+      32.97,
+      32.84,
+      32.72,
+      32.62,
+      32.54
     ],
     "upper_70": [
-      33.17,
-      33.49,
-      33.59,
-      33.67,
-      33.72,
-      33.78,
-      33.81,
-      33.83
+      33.69,
+      34.03,
+      34.14,
+      34.23,
+      34.32,
+      34.41,
+      34.45,
+      34.49
     ],
     "lower_90": [
-      33.17,
-      32.56,
-      32.29,
-      32.07,
-      31.9,
-      31.71,
-      31.58,
-      31.46
+      33.69,
+      33.08,
+      32.81,
+      32.6,
+      32.42,
+      32.26,
+      32.09,
+      31.96
     ],
     "upper_90": [
-      33.17,
-      33.7,
-      33.91,
-      34.06,
-      34.15,
-      34.24,
-      34.3,
-      34.38
+      33.69,
+      34.26,
+      34.47,
+      34.61,
+      34.76,
+      34.88,
+      35.0,
+      35.1
     ],
     "paths": [
       [
-        33.17,
-        32.79,
+        33.69,
+        33.13,
+        33.43,
+        32.52,
+        32.08,
         32.47,
-        31.73,
-        31.82,
-        31.95,
-        31.54,
-        31.68
+        32.59,
+        33.03
       ],
       [
-        33.17,
-        33.07,
-        33.1,
-        32.56,
-        32.24,
-        32.21,
-        32.48,
-        33.41
+        33.69,
+        33.88,
+        33.62,
+        33.39,
+        33.03,
+        32.81,
+        32.7,
+        32.84
       ],
       [
-        33.17,
-        32.76,
-        32.97,
-        32.4,
-        32.53,
-        32.56,
-        32.32,
-        31.95
+        33.69,
+        33.45,
+        32.98,
+        32.87,
+        32.45,
+        32.68,
+        32.77,
+        32.83
       ],
       [
-        33.17,
-        33.64,
-        33.46,
-        33.34,
-        33.75,
-        33.24,
-        33.38,
-        33.14
+        33.69,
+        33.81,
+        34.01,
+        33.9,
+        34.06,
+        34.39,
+        33.86,
+        34.23
       ],
       [
+        33.69,
+        33.99,
+        33.35,
+        33.87,
+        33.93,
+        34.31,
+        34.09,
+        34.36
+      ],
+      [
+        33.69,
+        33.54,
         33.17,
         33.2,
-        32.66,
-        32.77,
-        32.83,
-        32.34,
-        32.32,
-        32.18
+        33.77,
+        34.3,
+        33.88,
+        33.94
       ],
       [
-        33.17,
-        33.21,
-        32.63,
-        32.65,
-        32.65,
-        32.51,
-        32.24,
-        32.0
-      ],
-      [
-        33.17,
-        33.41,
-        32.3,
-        32.65,
-        32.94,
-        33.02,
-        33.05,
-        33.02
-      ],
-      [
-        33.17,
-        33.02,
-        33.12,
-        33.26,
-        33.73,
-        33.3,
-        33.48,
-        33.41
-      ],
-      [
-        33.17,
-        33.05,
-        33.44,
-        33.31,
-        32.79,
-        33.17,
-        32.84,
-        32.62
-      ],
-      [
-        33.17,
-        32.89,
-        33.02,
-        33.05,
-        33.5,
-        33.5,
-        34.26,
-        34.44
-      ],
-      [
-        33.17,
-        33.14,
-        32.86,
-        33.36,
-        33.23,
-        33.54,
-        33.73,
-        33.62
-      ],
-      [
-        33.17,
-        34.13,
-        34.17,
-        33.85,
-        33.53,
-        33.48,
-        32.94,
-        33.48
-      ],
-      [
-        33.17,
-        33.41,
-        33.84,
         33.69,
-        33.53,
-        32.49,
-        31.75,
-        31.84
+        33.45,
+        33.4,
+        33.67,
+        33.16,
+        32.79,
+        32.96,
+        32.51
       ],
       [
-        33.17,
-        32.98,
-        32.8,
-        32.98,
-        33.01,
-        32.6,
-        32.26,
-        32.68
+        33.69,
+        33.69,
+        33.47,
+        33.73,
+        33.55,
+        34.29,
+        33.91,
+        34.1
       ],
       [
-        33.17,
-        32.95,
-        33.61,
-        33.96,
-        34.42,
-        34.34,
-        34.59,
-        34.61
-      ],
-      [
-        33.17,
-        32.71,
-        32.52,
-        32.54,
-        32.66,
-        32.67,
-        33.12,
-        33.1
-      ],
-      [
-        33.17,
-        33.09,
-        32.7,
-        33.17,
-        33.21,
-        33.07,
-        33.09,
-        32.56
-      ],
-      [
-        33.17,
-        32.7,
-        32.6,
-        32.14,
-        32.19,
-        32.72,
+        33.69,
+        33.46,
+        33.18,
+        33.06,
         32.58,
+        32.45,
+        32.44,
         32.38
       ],
       [
-        33.17,
-        33.24,
-        33.57,
-        33.32,
-        33.98,
-        33.88,
-        34.06,
-        34.4
+        33.69,
+        33.5,
+        33.11,
+        32.84,
+        32.54,
+        32.52,
+        32.52,
+        32.51
       ],
       [
-        33.17,
+        33.69,
+        33.71,
+        33.58,
+        33.53,
+        33.76,
+        34.13,
+        34.07,
+        33.45
+      ],
+      [
+        33.69,
+        33.74,
+        34.18,
+        34.39,
+        34.15,
+        34.06,
+        33.82,
+        33.8
+      ],
+      [
+        33.69,
+        33.58,
+        33.94,
+        34.23,
+        34.18,
+        34.4,
+        33.78,
+        33.98
+      ],
+      [
+        33.69,
+        33.59,
+        33.59,
+        34.3,
+        34.25,
+        34.82,
+        34.78,
+        35.36
+      ],
+      [
+        33.69,
+        33.97,
+        34.77,
+        34.71,
+        34.38,
+        34.61,
+        34.41,
+        34.15
+      ],
+      [
+        33.69,
+        33.74,
+        33.47,
+        33.49,
+        33.0,
+        33.47,
+        33.99,
+        34.49
+      ],
+      [
+        33.69,
+        33.97,
+        33.99,
+        33.57,
+        33.16,
+        33.67,
+        33.83,
+        33.48
+      ],
+      [
+        33.69,
+        33.52,
         33.26,
-        32.75,
-        32.75,
-        32.65,
-        33.05,
+        33.52,
+        33.67,
+        33.48,
+        33.27,
+        33.43
+      ],
+      [
+        33.69,
+        33.42,
+        33.6,
+        32.77,
+        32.32,
+        32.57,
+        32.35,
+        32.48
+      ],
+      [
+        33.69,
+        33.69,
+        33.18,
+        33.14,
         33.3,
-        32.88
+        32.92,
+        32.74,
+        32.42
       ]
     ]
   },
   "backtest": {
     "daily": {
-      "mape_1d": 0.73,
-      "mape_7d": 2.66,
-      "mape_30d": 7.34
+      "mape_1d": 0.74,
+      "mape_7d": 2.72,
+      "mape_30d": 7.39
     },
     "weekly": {
-      "mape_1w": 1.82,
-      "mape_4w": 3.83,
-      "mape_13w": 2.51
+      "mape_1w": 1.78,
+      "mape_4w": 3.75,
+      "mape_13w": 2.39
     },
     "monthly": {
-      "mape_1m": 4.84,
-      "mape_3m": 2.62,
-      "mape_6m": 3.62
+      "mape_1m": 4.65,
+      "mape_3m": 2.59,
+      "mape_6m": 3.42
     }
   }
 }
